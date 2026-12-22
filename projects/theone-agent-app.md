@@ -22,7 +22,7 @@ A single-owner centre ran accounting in spreadsheets and by hand, managed freela
 | Members | Spreadsheet-like table → detail view; historical spreadsheet data imported by period |
 | Agents | **Accounting agent** — answers questions over the ledger, proposes analysis questions proactively (e.g., monthly revenue vs. target, attendance-based product suggestions). **Content agent** — topic → plan → outline proposals → user picks → draft → **approval**. **HR agent** — personnel records and status changes |
 | LLM layer | Claude Messages API by default; adapter boundary allows switching to local Ollama |
-| Distribution | Electron-packaged `.exe`; public release ships without keys, owner build ships with keys bundled |
+| Distribution | Electron-packaged `.exe` |
 
 ## Design decisions I would defend in a review
 
@@ -31,10 +31,10 @@ A single-owner centre ran accounting in spreadsheets and by hand, managed freela
 - **Human-in-the-loop by construction**: the content agent cannot publish without an explicit approval step; the accounting agent *proposes* questions rather than silently acting — the same "endorse / abstain" stance as my research on selective prediction
 - **Undecided requirements → admin settings**, not hard-coded values
 
-## How it was built (honest note)
+## How it was built
 
 Requirements interviews, architecture choices, feature specs, data schema, review of generated code and functional testing were mine; most code was written in collaboration with AI coding agents. Planning documents are versioned (`기획안 v0.3`, `시스템설계서 v0.2`, …) alongside the code.
 
 ## Status
 
-Core skeleton, schema, login / settings and shared infrastructure done; module completion and the owner's installer build in progress.
+In daily use by the centre's owner, with development continuing.

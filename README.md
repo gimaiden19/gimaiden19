@@ -53,7 +53,7 @@ Full list with abstracts → [`publications/`](publications/README.md)
 ## Projects
 
 - **Operations-management LLM Agent app** (2026.09 –) — Next.js 15 + SQLite/Drizzle, role-based agents (accounting / content / HR) on the Claude Messages API with an Ollama-swappable adapter, Electron installer. → [projects/theone-agent-app.md](projects/theone-agent-app.md)
-- **Carrot-washing line transport automation** (2026, team lead) — field measurement, bottleneck analysis, spec for an autonomous cart + lift. → [projects/smart-cart.md](projects/smart-cart.md)
+- **Carrot-washing line transport automation** (2026, team lead) — field measurement, bottleneck analysis and specification of a smart transport cart, now being built. → [projects/smart-cart.md](projects/smart-cart.md)
 - **Teaching** — Isaac Lab RL labs, synthetic-data & sim-to-real gap module, ROS2/Gazebo SLAM lab (bootcamp / undergraduate TA). → [projects/teaching.md](projects/teaching.md)
 
 ---
