@@ -5,7 +5,7 @@ Researcher · Korea Electronics Technology Institute (KETI), 2026.12 –
 
 **Research question I keep returning to:** *before a simulation result or an AI judgement is sent to a real machine or a real person, under which conditions can it be trusted — and how do we measure that?*
 
-- 📧 gimaiden19@jj.ac.kr
+- 📧 gimaiden19@gmail.com
 - 📍 Jeonbuk, Korea
 
 ---
