@@ -10,6 +10,7 @@ _Last updated: 2026-12-22_
 | J2 | Gim, J., Min, J. Measurement-guided selection of Fourier amplitude components for training-free sim-to-real correction in low-label semantic segmentation. *Signal, Image and Video Processing*. | Under review (SCI) | [→](2026-SIVP-fourier-component-selection.md) |
 | J3 | Gim, J., Ko, S. NutriHeal: Graph-Derived APWIS Evidence with Goal-Conditioned Selective Verification under Incomplete Nutrition Data. *Knowledge-Based Systems*, KNOSYS-D-26-11029. | **Accepted** (SCI), 2026-11 · in press | [→](2026-KBS-nutriheal.md) |
 | J4 | 김종훈, 민정익. 다중 지표 기반 Sim-to-Real 갭 진단: 시뮬레이터 보정 효과의 예측 구간 및 구동 조건 의존성 분석. | Unpublished manuscript (2026) | [→](2026-KROS-sim2real-gap-diagnosis.md) |
+| J5 | 김종훈, 민정익. 운영 기록으로 디스패칭을 학습한 반도체 공장 트윈의 설비 감축 효과 검증: 산출량 재현 정확도와 손실 순위 예측의 불일치. *한국시뮬레이션학회 논문지*. | Under review | [→](2026-JKSS-fab-twin-tool-removal.md) |
 
 ## Conference papers
 

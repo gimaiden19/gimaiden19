@@ -30,7 +30,10 @@ Nutrition data is often incomplete, yet recommenders answer anyway. I design sys
 
 ### 3. Digital twins for manufacturing
 
-My M.S. thesis uses SMT2020, a public semiconductor-fab simulation testbed, to compare a digital twin whose dispatching is learned from operation logs with a twin that follows dispatching rules. [Thesis](publications/thesis-digital-twin.md)
+A digital twin is often trusted because it reproduces current output. I test whether that is enough when the twin is used to choose between changes to the factory.
+
+- **Tool removal in a semiconductor fab** — On the public SMT2020 testbed, a twin with dispatching learned from operating records had a throughput error of only 0.74 %, the lowest of four twins in the first experiment. Yet in all 16 simulated fab histories across two experiments, it picked the wrong one of two removal plans as the less costly. [Journal of the Korea Society for Simulation, under review](publications/2026-JKSS-fab-twin-tool-removal.md)
+- **M.S. thesis** — Learned and rule-based dispatching compared in a semiconductor-fab digital twin. [Thesis](publications/thesis-digital-twin.md)
 
 ---
 
@@ -43,6 +46,7 @@ My M.S. thesis uses SMT2020, a public semiconductor-fab simulation testbed, to c
 | J2 | Measurement-guided selection of Fourier amplitude components for training-free sim-to-real correction | Signal, Image and Video Processing · SCI | Under review |
 | J3 | NutriHeal: Graph-Derived APWIS Evidence with Goal-Conditioned Selective Verification | Knowledge-Based Systems · SCI | **Accepted** 2026.11 |
 | J4 | 다중 지표 기반 Sim-to-Real 갭 진단: 시뮬레이터 보정 효과의 예측 구간 및 구동 조건 의존성 분석 | – | Unpublished manuscript |
+| J5 | 운영 기록으로 디스패칭을 학습한 반도체 공장 트윈의 설비 감축 효과 검증: 산출량 재현 정확도와 손실 순위 예측의 불일치 | 한국시뮬레이션학회 논문지 | Under review |
 | P1–P2 | Top-N 레시피 추천 방법 및 장치 (×2) | KR 10-2026-0166621 / 0166622 | Filed 2026.09 |
 | T | Learned vs. rule-based dispatching in a semiconductor-fab digital twin | M.S. thesis, Jeonju University | Expected 2027.02 |
 
